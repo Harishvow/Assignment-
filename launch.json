@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch on iPhone 14",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "1A57F871-C59F-4361-96D7-C1D4C40F8A35"
+    }
+  ]
+}
