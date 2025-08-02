@@ -1,0 +1,7 @@
+com.example.my_app-pngs-0 /Users/harish/my_app/android/build/generated/res/pngs/release
+com.example.my_app-resValues-1 /Users/harish/my_app/android/build/generated/res/resValues/release
+com.example.my_app-packageReleaseResources-2 /Users/harish/my_app/android/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+com.example.my_app-packageReleaseResources-3 /Users/harish/my_app/android/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+com.example.my_app-release-4 /Users/harish/my_app/android/build/intermediates/merged_res/release/mergeReleaseResources
+com.example.my_app-main-5 /Users/harish/my_app/android/src/main/res
+com.example.my_app-release-6 /Users/harish/my_app/android/src/release/res
